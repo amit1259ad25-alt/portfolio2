@@ -9,6 +9,7 @@ const App = () => {
    <Router>
     <Routes>
       <Route path='/input' element={<Input/>} />
+      <Route path='/' element={<Input/>} />
       <Route path='/login' element={<LoginPage/>} />
       <Route path='/admin' element={<AdminDashboard/>} />
     </Routes>
